@@ -1,0 +1,18 @@
+Design Memo
+Why is a hash table the right structure for fast lookups?
+How did you handle collisions?
+When might an engineer choose a hash table over a list or tree?
+
+A hash table is the right data structure for fast lookups because data can be found much quicker since you don't have to scan 
+through every item one by one like you would a list. A hash table uses a hash function to calculate where the data is stored 
+which makes searching faster since the program can go directly to the index the contact is stored at. 
+
+I handled collisions by using separate chaining with linked lists so that when there were multiple keys assigned to the same 
+index, they would both be added instead of one replacing the other. Then to handle when there are multiple of the same keys, the 
+contact number updates to the new value rather than being added as a separate person.
+
+An engineer might choose a hash table over a list or tree when fast access to data is more important than keeping items in order.
+Lists are great for when order and duplicates matter but searching is slower since to search, you have to iterate through every value, 
+checking one by one for matches. Trees are useful too when you need data to stay organized and in an order but a hash table is 
+just the better choice when choosing for speed and the order does not matter. Comparing Hash tables to lists specifically, lists have 
+a lookup time of O(n) while hash tables have an average lookup time of O(1) making hash tables typically much faster.
